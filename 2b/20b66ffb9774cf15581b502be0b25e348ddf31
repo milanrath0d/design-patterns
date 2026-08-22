@@ -1,0 +1,20 @@
+pom.xml
+  s_3661d524744e1c::t_2d785d021ac2d7 50-56
+  s_3661d524744e1c::t_0a697bee82b03e 10-11,24,31,41,46,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "2b20b66ffb9774cf15581b502be0b25e348ddf31",
+  "prompts": {},
+  "sessions": {
+    "s_3661d524744e1c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fd33724b-ebc9-4afd-8307-2d690c9dd1d8",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Milan Rathod <milan.rathod0510@gmail.com>"
+    }
+  }
+}
