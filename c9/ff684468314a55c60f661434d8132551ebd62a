@@ -1,0 +1,27 @@
+src/main/java/system/snowflake/SnowflakeIdGenerator.java
+  s_3661d524744e1c::t_b0a77e18ff65e3 1-10
+src/main/java/system/snowflake/SnowflakeId.java
+  s_3661d524744e1c::t_b6a248c8432f65 1-20
+src/main/java/system/snowflake/SnowflakeIdGeneratorImpl.java
+  s_3661d524744e1c::t_14294163fba606 1-87
+src/main/java/system/snowflake/SnowflakeIdGeneratorFactory.java
+  s_3661d524744e1c::t_b6f18603ecf655 1-12
+src/test/java/system/snowflake/SnowflakeIdGeneratorTest.java
+  s_3661d524744e1c::t_74ef409a688c76 1-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "c9ff684468314a55c60f661434d8132551ebd62a",
+  "prompts": {},
+  "sessions": {
+    "s_3661d524744e1c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fd33724b-ebc9-4afd-8307-2d690c9dd1d8",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Milan Rathod <milan.rathod0510@gmail.com>"
+    }
+  }
+}
