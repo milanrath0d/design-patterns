@@ -1,0 +1,49 @@
+src/test/java/system/urlshortener/UrlShortenerTest.java
+  s_5a034d4374d0ce::t_fee33489859c5f 1-211
+src/main/java/system/urlshortener/Base62.java
+  s_5a034d4374d0ce::t_4552f4535910cb 1-83
+src/main/java/system/urlshortener/ShortCodeGenerator.java
+  s_5a034d4374d0ce::t_c5b06df2f4696f 1-14
+src/main/java/system/urlshortener/UrlShortenerFactory.java
+  s_5a034d4374d0ce::t_bfe81f8c97fc9c 1-29
+src/main/java/system/urlshortener/IdRangeAllocator.java
+  s_5a034d4374d0ce::t_a46c291c5b0fe8 1-19
+src/main/java/system/urlshortener/UrlStore.java
+  s_5a034d4374d0ce::t_1082b013cb7a46 1-20
+src/main/java/system/urlshortener/InMemoryUrlStore.java
+  s_5a034d4374d0ce::t_ab4a8b47152288 1-45
+src/test/java/system/urlshortener/Base62Test.java
+  s_5a034d4374d0ce::t_531c30a31042e6 1-109
+src/main/java/system/urlshortener/UrlShortenerImpl.java
+  s_5a034d4374d0ce::t_8f4b37affc6566 1-55
+src/test/java/system/urlshortener/SequentialShortCodeGeneratorTest.java
+  s_5a034d4374d0ce::t_9b9b2b47d96680 1-180
+src/main/java/system/urlshortener/SnowflakeShortCodeGenerator.java
+  s_5a034d4374d0ce::t_4284363c821368 1-33
+src/test/java/system/urlshortener/InMemoryUrlStoreTest.java
+  s_5a034d4374d0ce::t_9b62ea66af5c73 1-79
+src/main/java/system/urlshortener/InMemoryIdRangeAllocator.java
+  s_5a034d4374d0ce::t_e2a2082ecc9213 1-35
+src/main/java/system/urlshortener/UrlNotFoundException.java
+  s_5a034d4374d0ce::t_621eed50ca7c0c 1-13
+src/main/java/system/urlshortener/SequentialShortCodeGenerator.java
+  s_5a034d4374d0ce::t_ddbc24aa8a8e62 1-94
+src/main/java/system/urlshortener/UrlShortener.java
+  s_5a034d4374d0ce::t_da410d69714ec0 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "e475ee682327aa27154086e40d8f0768d2e28865",
+  "prompts": {},
+  "sessions": {
+    "s_5a034d4374d0ce": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4ce3936e-fe9d-42d4-b0ea-52948d84d73e",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Milan Rathod <milan.rathod0510@gmail.com>"
+    }
+  }
+}
